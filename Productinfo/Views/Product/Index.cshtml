@@ -1,0 +1,11 @@
+﻿@model IEnumerable<Productinfo.Models.Product>
+
+
+<h2>Product Page</h2>
+
+<div class="row">
+    @foreach (var product in Model)
+    {
+        @await Html.PartialAsync("_ProductCard", product)
+    }
+</div>

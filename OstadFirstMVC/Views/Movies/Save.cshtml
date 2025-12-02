@@ -1,0 +1,31 @@
+﻿@model OstadFirstMVC.Models.Movie
+
+@* <a asp-controller="Home" asp-action="Index"> Go to Home Page </a> *@
+
+<h2>Save Movie</h2>
+<hr/>
+
+<form asp-action="Save" method="post">
+    <div>
+        <label asp-for="Name" class="control-label"></label><br/>
+        <input asp-for="Name" class="form-control"/>
+        <span asp-validation-for="Name" class="text-danger">Please fulfill this field</span>
+    </div>
+    <br />
+    <div>
+        <label asp-for="Genre" class="control-label"></label><br />
+        <input asp-for="Genre" class="form-control" />
+    </div>
+    <br />
+    <button type="submit" class="btn btn-primary">Save</button>
+</form>
+
+
+
+
+@section Scripts {
+    <script>
+        console.log("This is movie save page.")
+    </script>
+}
+
