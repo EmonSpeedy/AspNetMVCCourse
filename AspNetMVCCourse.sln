@@ -23,6 +23,12 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SOLIDExample", "DependencyI
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DIExample", "DIExample\DIExample.csproj", "{3C620FDD-0E0D-474E-90AE-265FEDC08D90}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DependencyLifetime", "DependencyLifetime\DependencyLifetime.csproj", "{B24D0A85-48D7-48BE-943B-99B54F86C6D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiddlewareExample", "MiddlewareExample\MiddlewareExample.csproj", "{436CBD95-D631-42FF-8FBD-D41DE54FBC50}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FilterExample", "FilterExample\FilterExample.csproj", "{1BAA51AC-080E-4433-8FC0-844554CD358A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -69,6 +75,18 @@ Global
 		{3C620FDD-0E0D-474E-90AE-265FEDC08D90}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3C620FDD-0E0D-474E-90AE-265FEDC08D90}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3C620FDD-0E0D-474E-90AE-265FEDC08D90}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B24D0A85-48D7-48BE-943B-99B54F86C6D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B24D0A85-48D7-48BE-943B-99B54F86C6D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B24D0A85-48D7-48BE-943B-99B54F86C6D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B24D0A85-48D7-48BE-943B-99B54F86C6D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{436CBD95-D631-42FF-8FBD-D41DE54FBC50}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{436CBD95-D631-42FF-8FBD-D41DE54FBC50}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{436CBD95-D631-42FF-8FBD-D41DE54FBC50}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{436CBD95-D631-42FF-8FBD-D41DE54FBC50}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1BAA51AC-080E-4433-8FC0-844554CD358A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BAA51AC-080E-4433-8FC0-844554CD358A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BAA51AC-080E-4433-8FC0-844554CD358A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BAA51AC-080E-4433-8FC0-844554CD358A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
